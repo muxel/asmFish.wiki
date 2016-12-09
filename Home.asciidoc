@@ -43,7 +43,7 @@ Commits on Nov 20, 2016
 
 Commits on Nov 19, 2016
     Reduce variable scope in swap_byte                          ---
-    Start searching for a repetition from the 4th ply behind    --- (todo)
+    Start searching for a repetition from the 4th ply behind    --- (todo) 
     Pawn shelter and pawn storm tuned                           bench: 5773672 (done)
     Fix compile error from previous patch                       ---
     Do not use GCC extension for anonymous unions               ---
@@ -51,24 +51,24 @@ Commits on Nov 19, 2016
     Non-quiet pruning tweak                                     bench: 5513149 (done)
 
 Commits on Nov 12, 2016
-    Make a version of Position::do_move() without the givesCheck parameter 
-																--- (check)
+    Make a version of Position::do_move() without the givesCheck parameter
+								--- (todo)
 
 Commits on Nov 10, 2016
     FEN parsing: add a second check for correctly setting e.p. square
                                                                 --- (todo)
-    Stack offset changed from -5 to -4                          --- (todo?)
+    Stack offset changed from -5 to -4                          --- (todo) 
     Update comments related after new see_ge()                  ---
 
 Commits on Nov 7, 2016
-    Allow benches with more than 2G nodes.                      --- (todo)
+    Allow benches with more than 2G nodes.                      ---
 
 Commits on Nov 6, 2016
-    Fix undefined behaviour with unaligned loads in syzygy code --- (should be checked?)
+    Fix undefined behaviour with unaligned loads in syzygy code ---
     Update AUTHORS for SF8                                      ---
     Fix a warning with debug=no                                 ---
 
-Commits on Nov 5, 2016 
+Commits on Nov 5, 2016
     Reproducible searches after ucinewgame                      --- (todo)
     Restore development version                                 ---
     Add explicit braces and fix a warning                       ---
